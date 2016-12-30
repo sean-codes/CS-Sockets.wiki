@@ -19,7 +19,7 @@ An echo server
 
     const csServer = require('./csServer');
     csServer.on('open', function(client){
-	client.on('message', function(message){
-		this.sendMessage(this, message);
-	});
+        client.on('message', function(message){
+            this.sendMessage(this, message);
+        });
     });
